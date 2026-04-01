@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="a7d7f3b2-a1cf-4c1a-9a79-cb9611b39096">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СистемыНалогообложения" category="Ref">
+				<xr:TypeId>d50733f7-6ac3-42a1-8f56-f68204d5b866</xr:TypeId>
+				<xr:ValueId>26ac6b08-84a3-46c9-81b7-3870b58a07ea</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СистемыНалогообложения" category="Manager">
+				<xr:TypeId>d73811a0-d150-42a5-8894-7c8d9bab1520</xr:TypeId>
+				<xr:ValueId>d1e9124c-0f6f-4693-a798-e04d6e4ddd15</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СистемыНалогообложения" category="List">
+				<xr:TypeId>6a7d56ae-4e52-47aa-a3fd-c694a0cf3a2b</xr:TypeId>
+				<xr:ValueId>8b600a27-6017-41d8-83b7-0638351c4c4b</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СистемыНалогообложения</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2e8a3590-bf7c-4224-859d-8f015dc99ef0</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

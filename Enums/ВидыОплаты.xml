@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="b7decf8b-6854-4551-8367-ffb19eb7996d">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыОплаты" category="Ref">
+				<xr:TypeId>4d31166c-4d0c-44ea-9ef9-90c1bfb34491</xr:TypeId>
+				<xr:ValueId>08090804-f5ca-4f70-a6cc-259b57660742</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыОплаты" category="Manager">
+				<xr:TypeId>3ed290d7-506d-4f8c-ad7d-3bd6e25efd51</xr:TypeId>
+				<xr:ValueId>cbc1e4de-c932-40e1-8981-dc03c59d0ac1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыОплаты" category="List">
+				<xr:TypeId>c892aa57-c0f6-45c9-829e-3e6bd692ac40</xr:TypeId>
+				<xr:ValueId>d951918d-3556-47af-8a38-26fa7c922dc5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыОплаты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>7c5a168e-9a20-4c3b-8e26-4edc1cad090d</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="7bd17d4a-27ec-4c19-878d-52c6ef5222b9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Наличными</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>058598db-3ae0-42e4-afea-7e194bd640b5</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="43307c87-54db-4981-a526-a99dd99fc698">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сертификатом</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7aeb9e33-fa03-49b6-b764-7450716941ef</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="87911101-2eed-4992-8986-071aed50c20e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Безналичные</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8bc83712-deed-4abf-bb63-d5c24b8df76b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c7338ecf-2014-46c6-97c8-a21440198823">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗаСчетФирмы</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6730dcb5-a1bb-4927-90a9-7b3be40d5921</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="5770bcf7-be2c-4149-abe6-11c2f17b35b6">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Сертификаты" category="Object">
+				<xr:TypeId>35b9d835-1ab0-43c0-bead-00fb03f2d8f8</xr:TypeId>
+				<xr:ValueId>fefcd9c4-d68c-4876-bd10-7e8c46c22efa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Сертификаты" category="Ref">
+				<xr:TypeId>1b90a20e-a151-40d5-8576-c68f8007197c</xr:TypeId>
+				<xr:ValueId>e7e2c600-39f6-4c10-9aaf-e7044ceb57df</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Сертификаты" category="Selection">
+				<xr:TypeId>2bc086ab-51fd-45e6-9e78-c85b20dd2fb9</xr:TypeId>
+				<xr:ValueId>eacfb4b9-958f-4244-a13b-c1f8065ce72d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Сертификаты" category="List">
+				<xr:TypeId>5b51d06f-79d0-4fee-899b-cd2f26c6e548</xr:TypeId>
+				<xr:ValueId>95c42bd9-2f1b-4a08-8202-9f82ffd8e3bd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Сертификаты" category="Manager">
+				<xr:TypeId>9fab67ed-324c-44ee-bd36-33aafd2f800a</xr:TypeId>
+				<xr:ValueId>32a7d41b-4fdd-4985-85fd-ee8d1fed86f7</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Сертификаты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>df5d2295-9061-4296-b5f6-ccb91abebd8f</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="cc0cf213-44fb-463c-81cc-e5812ca452d0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидСертификата</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e6c73b18-93c5-4c0b-a41a-941eba6c6f13</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ВидыСертификатов</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаСпискаРасширеннаяУпр</Form>
+			<Form>ФормаСпискаПоВидамСертификатов</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="5efb6709-3101-4366-97bd-70738257adcd">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.СтатусыКлиентов" category="Object">
+				<xr:TypeId>95b8564e-0a87-41c1-909a-71d72aba12ae</xr:TypeId>
+				<xr:ValueId>bf5dcb29-5b5c-4031-9aaf-7af11716ab3b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.СтатусыКлиентов" category="Ref">
+				<xr:TypeId>e4af9309-684c-4b1f-b305-20f81a908c0b</xr:TypeId>
+				<xr:ValueId>fa01329f-0143-4821-ae06-aa05b17433bb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.СтатусыКлиентов" category="Selection">
+				<xr:TypeId>487f3147-18f5-42a1-9bc5-18b59b8a1e5d</xr:TypeId>
+				<xr:ValueId>8d753b16-8e78-4d12-a2af-26231fdf829d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.СтатусыКлиентов" category="List">
+				<xr:TypeId>c56780b9-f6bc-4f5e-86d6-27ed85ff7102</xr:TypeId>
+				<xr:ValueId>6017c1f5-41e5-4722-b710-378950f9733f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.СтатусыКлиентов" category="Manager">
+				<xr:TypeId>a7879b64-2a7c-4db1-8be1-4ed7dc4eeef3</xr:TypeId>
+				<xr:ValueId>faa1f8c9-39e0-4aa0-87c5-14ec2c5d979d</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтатусыКлиентов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6cf1a8e6-f9ba-4041-bd1c-35d337602aaa</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

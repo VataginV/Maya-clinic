@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="881e1897-a89b-4845-83d5-300c7c30e70e">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СпособыРасчетаЧекаККМ" category="Ref">
+				<xr:TypeId>72f21305-05ef-4d8e-8b36-cc3dc8dc7618</xr:TypeId>
+				<xr:ValueId>1f8ecdb4-0557-4a24-a770-db7fc98a23f7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СпособыРасчетаЧекаККМ" category="Manager">
+				<xr:TypeId>34ee5105-2bd5-489f-b90b-3943d7180117</xr:TypeId>
+				<xr:ValueId>e9cdf565-27ed-4e20-813b-670c7d7a18de</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СпособыРасчетаЧекаККМ" category="List">
+				<xr:TypeId>43e8df1f-a079-41ec-adc0-03beeaf01e0d</xr:TypeId>
+				<xr:ValueId>71b456c0-48fe-4376-a12b-a0aef2bfe0ae</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СпособыРасчетаЧекаККМ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>09d2f45c-8ac2-46fd-837e-eeb39704d9e0</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="69287843-9032-4e1f-8dd2-a6f0edb0dd63">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Кредит</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>63bb9516-3dab-48cb-a2f9-227960e8a85d</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="5bf43d91-0528-4a93-a12b-5f7474e20a54">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Аванс</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1657a9aa-6e91-4819-a682-6cae71485ced</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

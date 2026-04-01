@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="41b30277-9cd8-4d27-aa72-e911b7afc4f9">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.КлассификаторыМинЗдрава" category="Object">
+				<xr:TypeId>e47f03a1-d573-4496-b80a-d686f42952ee</xr:TypeId>
+				<xr:ValueId>c31247f0-9639-4522-8b51-bf099473ff88</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.КлассификаторыМинЗдрава" category="Ref">
+				<xr:TypeId>4be28108-3ea0-45a6-b57d-c2ba6116caad</xr:TypeId>
+				<xr:ValueId>8f215a02-94f5-4859-9023-33bb366d2b38</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.КлассификаторыМинЗдрава" category="Selection">
+				<xr:TypeId>a5aa2621-7022-4115-ac94-42f31657af4b</xr:TypeId>
+				<xr:ValueId>5744ba9d-0ee4-43b1-b2b4-40d7e3dde1e1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.КлассификаторыМинЗдрава" category="List">
+				<xr:TypeId>9e149635-2957-4689-bbeb-6b2308cb7708</xr:TypeId>
+				<xr:ValueId>da2191ac-1d4d-4e42-a18f-0511434acee6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.КлассификаторыМинЗдрава" category="Manager">
+				<xr:TypeId>94b9c4b8-396f-4d0a-8fc8-e7b6ff1752cc</xr:TypeId>
+				<xr:ValueId>74f7fe0d-ffba-4605-822e-0a653fed1520</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КлассификаторыМинЗдрава</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>39d95ccd-57e5-475f-ab4a-971845af8aef</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

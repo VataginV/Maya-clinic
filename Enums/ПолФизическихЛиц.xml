@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="bdfad993-4ed1-48f4-a831-80a2ef58c2cd">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ПолФизическихЛиц" category="Ref">
+				<xr:TypeId>d022e292-5ede-4a3f-8b21-2dba00f228ef</xr:TypeId>
+				<xr:ValueId>275e9a7f-1418-4ace-9e8f-5fe0b74ee453</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ПолФизическихЛиц" category="Manager">
+				<xr:TypeId>3a55064a-852d-4911-8193-0ebb5acb2496</xr:TypeId>
+				<xr:ValueId>6e27fbf8-a157-409d-be8e-d31afaacb804</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ПолФизическихЛиц" category="List">
+				<xr:TypeId>7e795c6f-2c96-4677-bb44-2278c91b38a1</xr:TypeId>
+				<xr:ValueId>4e4eedb7-61af-499c-bce1-561d14788460</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПолФизическихЛиц</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>03f03e7b-60ac-4107-8b15-204c3bbcb035</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="dfa6adc4-a073-4492-a111-056a65efa6f1">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Мужской</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6d8917d3-d11b-42b1-af78-38a6a33c3afc</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="213478c5-0dab-4a5f-a9fb-e68efea4f6a3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Женский</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a2b930ca-8cc3-4db7-9b7c-be18ea11b5e6</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

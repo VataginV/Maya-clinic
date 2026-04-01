@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="6b9349f4-1726-4569-8628-288f6610b5d5">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Районы" category="Object">
+				<xr:TypeId>66931b8a-3815-43f5-8f07-043e686a9b9d</xr:TypeId>
+				<xr:ValueId>3f2ee680-064b-4783-9d7e-e021bd3b5fd9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Районы" category="Ref">
+				<xr:TypeId>30d7992f-9dc8-4e52-9672-787db325d8a9</xr:TypeId>
+				<xr:ValueId>7ddb7196-39de-47e3-b48b-7bc2332293a7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Районы" category="Selection">
+				<xr:TypeId>8bc061cb-4cf4-4a6e-b851-cbd888f07c4a</xr:TypeId>
+				<xr:ValueId>9744124c-b7c6-40e1-88b3-a077f9e6ab93</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Районы" category="List">
+				<xr:TypeId>68eff9cf-bf6d-4522-9b49-91c13ed29923</xr:TypeId>
+				<xr:ValueId>069c2648-3300-4a5a-a8b0-9474ea4dcede</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Районы" category="Manager">
+				<xr:TypeId>4c2ed91e-3a0b-48ae-b34b-97ab1ee14603</xr:TypeId>
+				<xr:ValueId>19f76765-83b3-47c0-b84e-0543d92cfa8d</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Районы</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6ba4360a-7f4a-4557-ab05-0ea4c69bb2aa</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

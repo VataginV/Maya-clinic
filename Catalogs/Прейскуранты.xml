@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="f2b8e0f8-6880-4e67-b2c5-15fa5b8f9958">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.Прейскуранты" category="Object">
+				<xr:TypeId>2d2c4909-6cac-4684-baee-31f46f3eafe6</xr:TypeId>
+				<xr:ValueId>33a1ce55-0ce0-4942-9e6b-901b999336dc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.Прейскуранты" category="Ref">
+				<xr:TypeId>d965aeb4-ef19-49d0-bf88-3c9ff8c68525</xr:TypeId>
+				<xr:ValueId>e4a943f8-b881-43f2-804d-740a75fc1486</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.Прейскуранты" category="Selection">
+				<xr:TypeId>c365c2fd-decf-4088-abc8-0134dfbe8fb6</xr:TypeId>
+				<xr:ValueId>7377dd42-991a-4f02-afb5-06c9cc303db5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.Прейскуранты" category="List">
+				<xr:TypeId>5cff6d7c-2170-4504-b333-2c06b99b4041</xr:TypeId>
+				<xr:ValueId>86780bbf-fff7-45e5-966b-d457a749c89b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.Прейскуранты" category="Manager">
+				<xr:TypeId>1094869c-f383-4802-92e6-a47d86e85b38</xr:TypeId>
+				<xr:ValueId>88c599ab-2467-434e-9463-0b36f7810abb</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Прейскуранты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>8b41cb59-08ba-4651-9245-8a6e58bd37ad</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

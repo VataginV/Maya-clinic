@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="9f208839-62af-4036-ac56-c8c54bedb242">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.СтраховыеПолисы" category="Object">
+				<xr:TypeId>5d352f6b-d6c0-474a-a12f-6b16e3bcecb7</xr:TypeId>
+				<xr:ValueId>349b5b0b-dbfd-48b6-a4c7-47c68cf763e8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.СтраховыеПолисы" category="Ref">
+				<xr:TypeId>86934de4-effb-4a0c-9d21-bf7cfa468d5b</xr:TypeId>
+				<xr:ValueId>851f76e7-d62b-4b15-8358-0e2166573915</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.СтраховыеПолисы" category="Selection">
+				<xr:TypeId>57343359-afc1-4892-82ae-cc9ea4c56898</xr:TypeId>
+				<xr:ValueId>a419db7f-6c80-473e-8f45-e9e8ebcddd1c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.СтраховыеПолисы" category="List">
+				<xr:TypeId>8c027d03-f6d6-4eea-95c6-47ea7e9dcd68</xr:TypeId>
+				<xr:ValueId>cfb5d7e4-3a40-4399-be64-b4e445cb8415</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.СтраховыеПолисы" category="Manager">
+				<xr:TypeId>fb378c38-aa0a-40d5-ba85-2b37db64ebc6</xr:TypeId>
+				<xr:ValueId>3a3755ef-1c0d-412f-b5e8-b68ee625ef95</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтраховыеПолисы</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f89e99b3-5df2-4994-9357-642dec439ca1</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

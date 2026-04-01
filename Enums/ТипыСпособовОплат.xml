@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="fe88309a-fc62-47d6-890c-13a7cd9506af">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыСпособовОплат" category="Ref">
+				<xr:TypeId>7ceda9ac-15e9-4151-a9c4-392148809dca</xr:TypeId>
+				<xr:ValueId>281cdfc9-16b1-43aa-9ddf-462f219a3b9b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыСпособовОплат" category="Manager">
+				<xr:TypeId>a50dbc09-fc16-4b3c-ba76-c12781e5a194</xr:TypeId>
+				<xr:ValueId>aeb189f4-9693-4ab1-b344-1be1e8bdd18c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыСпособовОплат" category="List">
+				<xr:TypeId>0b93b98b-c485-40f4-8428-89612cb2b44f</xr:TypeId>
+				<xr:ValueId>a68d4fd1-6e0b-4546-b311-3fd1fb19bafd</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыСпособовОплат</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>935ca2bd-8bfe-4dcb-9c92-489677d3fe3d</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="de90933e-c35b-40e9-bb48-b4e5aadc3c45">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Эквайринг</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8de7f630-939b-4d6e-ac7e-7357f3c60588</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d57a3895-3804-424c-89aa-7dd6bb2769b0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СБП</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>905d445f-762b-4ce3-a7f0-da3e4a6740f9</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d7f6b587-1915-48e9-8933-b93b7a436430">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Прочее</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>11a22bc1-86f4-4000-b544-fb066715d7d4</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

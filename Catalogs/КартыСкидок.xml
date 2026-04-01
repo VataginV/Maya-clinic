@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="c7cf14a7-336b-44a0-b1c6-69c33035208e">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.КартыСкидок" category="Object">
+				<xr:TypeId>723030cb-2012-4700-b18b-de1ed5fb6583</xr:TypeId>
+				<xr:ValueId>4aa7e7ad-140f-4e81-80d9-edf6d90de39a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.КартыСкидок" category="Ref">
+				<xr:TypeId>d5c780d5-0d18-4dc5-8ff4-775c563fb664</xr:TypeId>
+				<xr:ValueId>d98c75f7-a79c-4508-9a4e-9246e94fd16f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.КартыСкидок" category="Selection">
+				<xr:TypeId>c21a81c6-250a-4fbf-8267-48bc22dc392e</xr:TypeId>
+				<xr:ValueId>c3f6b5ec-0093-4cf9-b32d-b2aae74156a8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.КартыСкидок" category="List">
+				<xr:TypeId>207ca630-5b77-4d50-9062-8f505899f7c8</xr:TypeId>
+				<xr:ValueId>e3bd804c-fbac-4124-8e57-d62d8ed8951d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.КартыСкидок" category="Manager">
+				<xr:TypeId>8dae83e7-74cf-4977-a295-88f6637a1db0</xr:TypeId>
+				<xr:ValueId>34c35754-e448-426c-95e9-45b9ddbfd8d6</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>КартыСкидок</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>52af5ca8-5aca-42ed-8aa3-b6f3d7f83181</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>
